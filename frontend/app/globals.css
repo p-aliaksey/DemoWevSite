@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 255 255 255;
+  --foreground: 17 24 39;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  color: rgb(var(--foreground));
+  background: rgb(var(--background));
+}
+
+.container-responsive {
+  @apply max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.card {
+  @apply bg-white shadow-soft rounded-xl border border-gray-100;
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #2f6dff 0%, #19378f 100%);
+}
+
+
